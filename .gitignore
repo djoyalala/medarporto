@@ -1,0 +1,23 @@
+# Ignorer la base de données SQLite
+db.sqlite3
+
+# Ignorer les images uploadées
+/media/
+
+# Ignorer les fichiers temporaires Python
+__pycache__/
+*.pyc
+
+# Ignorer l'environnement virtuel
+venv/
+
+# Ignorer les fichiers de configuration sensibles
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+
+
+envmedar

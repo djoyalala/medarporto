@@ -1,0 +1,107 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact - Lémon Graphix{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1>CONTACT</h1>
+                <p class="subtitle">HOME / PAGES / CONTACT</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Info -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <div class="section-title">
+                    <p class="subtitle">Contact</p>
+                    <h2>LÉMON <span>Graphix</span></h2>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row g-4 mb-5">
+            <div class="col-md-4 text-center">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+                        <div class="mb-3">
+                            <i class="bi bi-envelope" style="font-size: 2rem; color: var(--secondary-color);"></i>
+                        </div>
+                        <h5>LÉMON GRAPHIX</h5>
+                        <p class="text-muted mb-0">lemongraphix@example.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+                        <div class="mb-3">
+                            <i class="bi bi-envelope" style="font-size: 2rem; color: var(--secondary-color);"></i>
+                        </div>
+                        <h5>GENERAL</h5>
+                        <p class="text-muted mb-0">dynastyrb@example.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+                        <div class="mb-3">
+                            <i class="bi bi-envelope" style="font-size: 2rem; color: var(--secondary-color);"></i>
+                        </div>
+                        <h5>TECHNICAL</h5>
+                        <p class="text-muted mb-0">tech@example.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Form -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-5">
+                        <h3 class="text-center mb-5">Envoyer un Message</h3>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Votre nom</label>
+                                    <input type="text" class="form-control" placeholder="Votre nom" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Votre email</label>
+                                    <input type="email" class="form-control" placeholder="Votre email" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Sujet</label>
+                                    <input type="text" class="form-control" placeholder="Sujet" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Message</label>
+                                    <textarea class="form-control" rows="5" placeholder="Votre message" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-book btn-lg w-100">
+                                        <i class="bi bi-send me-2"></i>ENVOYER MESSAGE
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

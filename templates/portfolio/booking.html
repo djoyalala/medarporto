@@ -1,0 +1,156 @@
+{% extends 'base.html' %}
+
+{% block title %}Booking - Lémon Graphix{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1>BOOKING</h1>
+                <p class="subtitle">HOME / PAGES / BOOKING</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Booking Form -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="section-title text-center">
+                    <p class="subtitle">Réservez</p>
+                    <h2>Votre <span>Projet</span></h2>
+                </div>
+                
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-5">
+                        <h3 class="text-center mb-5">Formulaire de Réservation</h3>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Nom complet *</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Email *</label>
+                                    <input type="email" class="form-control" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Téléphone</label>
+                                    <input type="tel" class="form-control">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Date souhaitée</label>
+                                    <input type="date" class="form-control">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Type de projet *</label>
+                                    <select class="form-select" required>
+                                        <option value="">Sélectionnez un service</option>
+                                        <option value="branding">Création de marque</option>
+                                        <option value="food">Affiche Food & Restaurant</option>
+                                        <option value="concert">Affiche de Concert</option>
+                                        <option value="sports">Affiche Sports & Game</option>
+                                        <option value="gym">Affiche GYM</option>
+                                        <option value="custom">Design Personnalisé</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Budget estimé</label>
+                                    <select class="form-select">
+                                        <option value="">Sélectionnez un budget</option>
+                                        <option value="100-200">$100 - $200</option>
+                                        <option value="200-500">$200 - $500</option>
+                                        <option value="500-1000">$500 - $1000</option>
+                                        <option value="1000+">$1000+</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Description du projet *</label>
+                                    <textarea class="form-control" rows="5" placeholder="Décrivez votre projet en détail..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Fichiers de référence</label>
+                                    <input type="file" class="form-control" multiple>
+                                    <small class="text-muted">Vous pouvez joindre des images ou documents de référence</small>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="urgent">
+                                        <label class="form-check-label" for="urgent">
+                                            Projet urgent (livraison prioritaire)
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-book btn-lg w-100">
+                                        <i class="bi bi-calendar-check me-2"></i>RÉSERVER MON PROJET
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing Info -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h3 class="mb-4">Tarifs de nos Services</h3>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+                                <h5>Standard</h5>
+                                <h3 class="text-primary">$100</h3>
+                                <p class="text-muted">Livraison en 3-5 jours</p>
+                                <ul class="list-unstyled">
+                                    <li><i class="bi bi-check text-success me-2"></i>1 concept</li>
+                                    <li><i class="bi bi-check text-success me-2"></i>2 révisions</li>
+                                    <li><i class="bi bi-check text-success me-2"></i>Format standard</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+                                <h5>Premium</h5>
+                                <h3 class="text-primary">$200</h3>
+                                <p class="text-muted">Livraison en 2-3 jours</p>
+                                <ul class="list-unstyled">
+                                    <li><i class="bi bi-check text-success me-2"></i>3 concepts</li>
+                                    <li><i class="bi bi-check text-success me-2"></i>5 révisions</li>
+                                    <li><i class="bi bi-check text-success me-2"></i>Formats multiples</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+                                <h5>VIP</h5>
+                                <h3 class="text-primary">$500</h3>
+                                <p class="text-muted">Livraison en 24h</p>
+                                <ul class="list-unstyled">
+                                    <li><i class="bi bi-check text-success me-2"></i>5 concepts</li>
+                                    <li><i class="bi bi-check text-success me-2"></i>Révisions illimitées</li>
+                                    <li><i class="bi bi-check text-success me-2"></i>Support prioritaire</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
